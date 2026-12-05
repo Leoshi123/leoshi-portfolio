@@ -4,7 +4,9 @@ A small portfolio that shows a project catalogue and lets you publish new
 projects. The UI is React + TypeScript; the catalogue API is Python + FastAPI
 with SQLite.
 
-Live demo: https://leoshi123.github.io/leoshi-portfolio/
+Live demo: https://leoshi-portfolio.pages.dev
+
+Mirror: https://leoshi123.github.io/leoshi-portfolio/
 
 ## Why the app has two data sources
 
@@ -82,9 +84,25 @@ Publishing then asks for the server `ADMIN_TOKEN` in the form.
 
 ## Deploy
 
-### Frontend (GitHub Pages)
+### Frontend (Cloudflare Pages)
 
-The site is published from the `gh-pages` branch. To redeploy:
+The production site is served by a Cloudflare Pages project named
+`leoshi-portfolio` (direct upload, no Git integration). It lives at the domain
+root, so the build must use base `/`:
+
+```powershell
+cd web
+npm run build:cloudflare
+wrangler pages deploy dist --project-name leoshi-portfolio --branch main
+```
+
+`wrangler` needs a Cloudflare API token with the *Pages:Edit* permission. Pass it
+through the `CLOUDFLARE_API_TOKEN` environment variable for the command only;
+never commit it or write it to a file in this repository.
+
+### Frontend (GitHub Pages mirror)
+
+The mirror is published from the `gh-pages` branch. To redeploy:
 
 ```powershell
 cd web
@@ -92,8 +110,8 @@ npm run build
 # copy web/dist to a clean checkout of the gh-pages branch and push
 ```
 
-`web/.env.production` sets `VITE_BASE=/leoshi-portfolio/`. Change it to `/` if
-you host the app at a domain root.
+`web/.env.production` sets `VITE_BASE=/leoshi-portfolio/` for the GitHub Pages
+subpath. `npm run build:cloudflare` overrides it to `/` on the command line.
 
 ### API (any Python host)
 
