@@ -1,0 +1,90 @@
+[
+  {
+    "id": "aigatekeeper",
+    "title": "AIGatekeeper",
+    "description": "Security middleware for AI coding agents: scrubs secrets, removes tracking metadata and prunes token-heavy context before it reaches the model.",
+    "repoUrl": "https://github.com/Leoshi123/AIGatekeeper",
+    "liveUrl": null,
+    "language": "Python",
+    "tags": ["security", "ai", "cli"],
+    "featured": true,
+    "createdAt": "2026-10-12T13:28:19Z"
+  },
+  {
+    "id": "leoide",
+    "title": "LeoIDE",
+    "description": "A high-performance mobile IDE for Android that compiles C/C++, Python, PHP and web projects natively. No ads, no telemetry — built for people who write code on their phone.",
+    "repoUrl": "https://github.com/Leoshi123/LeoIDE",
+    "liveUrl": null,
+    "language": "Dart",
+    "tags": ["flutter", "mobile", "ide"],
+    "featured": true,
+    "createdAt": "2026-06-18T11:04:58Z"
+  },
+  {
+    "id": "nizachat",
+    "title": "nizaChat",
+    "description": "University social network for humor and memes. A mobile-first feed with authentication, publishing and reactions.",
+    "repoUrl": "https://github.com/Leoshi123/frosting",
+    "liveUrl": "https://nizachat.vercel.app",
+    "language": "JavaScript",
+    "tags": ["react", "social", "web"],
+    "featured": true,
+    "createdAt": "2026-06-13T16:56:02Z"
+  },
+  {
+    "id": "tswh",
+    "title": "TSWH Telemetry",
+    "description": "Desktop agent that reports CPU and memory load, the active window and display FPS in real time, so you can see what your machine is really doing.",
+    "repoUrl": "https://github.com/Leoshi123/Telemetry-System-with-Hardware-and-Window-Monitoring-TSWH-",
+    "liveUrl": null,
+    "language": "Python",
+    "tags": ["telemetry", "monitoring", "desktop"],
+    "featured": false,
+    "createdAt": "2026-08-19T01:25:06Z"
+  },
+  {
+    "id": "leoshi-blogges",
+    "title": "Leoshi Blogges",
+    "description": "Personal blog platform with markdown posts and a lightweight, distraction-free reading experience.",
+    "repoUrl": "https://github.com/Leoshi123/leoshi-blogges",
+    "liveUrl": "https://leoshi-blogges.vercel.app",
+    "language": "JavaScript",
+    "tags": ["blog", "markdown", "web"],
+    "featured": false,
+    "createdAt": "2026-05-07T19:43:35Z"
+  },
+  {
+    "id": "metro-ethernet-blog",
+    "title": "Metro Ethernet Blog",
+    "description": "Technical blog that explains Metro Ethernet architecture and services with interactive diagrams.",
+    "repoUrl": "https://github.com/Leoshi123/metro-ethernet-blog",
+    "liveUrl": "https://metro-ethernet-blog.vercel.app",
+    "language": "HTML",
+    "tags": ["networking", "docs"],
+    "featured": false,
+    "createdAt": "2026-04-14T17:54:24Z"
+  },
+  {
+    "id": "fierro-y-letra",
+    "title": "Fierro y Letra",
+    "description": "Editorial web experiment that pairs expressive typography with interaction design.",
+    "repoUrl": "https://github.com/Leoshi123/fierro-y-letra",
+    "liveUrl": null,
+    "language": "JavaScript",
+    "tags": ["design", "typography"],
+    "featured": false,
+    "createdAt": "2026-09-25T19:00:57Z"
+  },
+  {
+    "id": "db-nivel1",
+    "title": "DB Nivel 1",
+    "description": "Foundational relational database exercise: schema design, CRUD flows and hand-written SQL queries.",
+    "repoUrl": "https://github.com/Leoshi123/db_nivel1",
+    "liveUrl": null,
+    "language": "PHP",
+    "tags": ["sql", "database"],
+    "featured": false,
+    "createdAt": "2026-05-12T20:48:24Z"
+  }
+]
